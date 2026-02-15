@@ -6,7 +6,7 @@ Jedná se o dvourozměrnou hrou, jejímž cílem je seskládat výsledný obráz
 
 ## Struktura aplikace
 1.  _**Nastavení**_
-    - Uživatel si může vybrat fotografii buď z nabídky, nebo ze svého počítače, a rovněž nastavit obtížnost hlavolamu
+    - Uživatel může zvolit fotografii z nabídky nebo vlastní a nastavit obtížnost hlavolamu
     - Podle zvolené obtížnosti se vytvoří počet dílků z vybrané fotografie, které se následně zobrazí v aplikaci
       
 2.  _**Herní scéna**_
